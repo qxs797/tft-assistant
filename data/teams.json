@@ -1,0 +1,183 @@
+{
+  "version": "14.1",
+  "teams": [
+    {
+      "id": "team_1",
+      "name": "神谕法师",
+      "tier": "S",
+      "champions": [
+        { "championId": "ahri", "position": { "row": 3, "col": 3 }, "items": ["blue_buff", "rabadons_deathcap"] },
+        { "championId": "lissandra", "position": { "row": 3, "col": 4 }, "items": ["morellonomicon"] },
+        { "championId": "illaoi", "position": { "row": 0, "col": 3 }, "items": ["sunfire_cape", "warmogs_armor"] },
+        { "championId": "sett", "position": { "row": 0, "col": 4 }, "items": [] },
+        { "championId": "neeko", "position": { "row": 2, "col": 2 }, "items": [] },
+        { "championId": "syndra", "position": { "row": 3, "col": 2 }, "items": ["archangels_staff"] },
+        { "championId": "kogmaw", "position": { "row": 3, "col": 5 }, "items": [] }
+      ],
+      "traits": [
+        { "traitId": "arcane", "count": 5 },
+        { "traitId": "fated", "count": 2 }
+      ],
+      "coreItems": ["blue_buff", "rabadons_deathcap", "sunfire_cape"],
+      "avgPlacement": 3.2,
+      "top4Rate": 68.5,
+      "winRate": 22.3,
+      "playstyle": "前期攒经济，7级D牌找阿狸和莉莉娅，优先给阿狸蓝BUFF和法强装"
+    },
+    {
+      "id": "team_2",
+      "name": "幽魂决斗",
+      "tier": "S",
+      "champions": [
+        { "championId": "yasuo", "position": { "row": 0, "col": 3 }, "items": ["infinity_edge", "bloodthirster"] },
+        { "championId": "fiora", "position": { "row": 0, "col": 4 }, "items": ["titans_resolve"] },
+        { "championId": "kayn", "position": { "row": 1, "col": 3 }, "items": ["edge_of_night"] },
+        { "championId": "zed", "position": { "row": 2, "col": 4 }, "items": [] },
+        { "championId": "sylas", "position": { "row": 1, "col": 2 }, "items": [] },
+        { "championId": "janna", "position": { "row": 3, "col": 3 }, "items": [] }
+      ],
+      "traits": [
+        { "traitId": "duelist", "count": 6 },
+        { "traitId": "ghostly", "count": 2 }
+      ],
+      "coreItems": ["infinity_edge", "bloodthirster", "titans_resolve"],
+      "avgPlacement": 3.4,
+      "top4Rate": 65.2,
+      "winRate": 19.8,
+      "playstyle": "低费赌狗阵，5级慢D追3星亚索，中期成型后连胜"
+    },
+    {
+      "id": "team_3",
+      "name": "护卫射手",
+      "tier": "A",
+      "champions": [
+        { "championId": "aphelios", "position": { "row": 3, "col": 3 }, "items": ["guinsoos_rageblade", "giant_slayer"] },
+        { "championId": "caitlyn", "position": { "row": 3, "col": 4 }, "items": ["infinity_edge"] },
+        { "championId": "thresh", "position": { "row": 0, "col": 3 }, "items": ["sunfire_cape"] },
+        { "championId": "leona", "position": { "row": 0, "col": 4 }, "items": ["warmogs_armor"] },
+        { "championId": "braum", "position": { "row": 0, "col": 2 }, "items": [] },
+        { "championId": "ashe", "position": { "row": 3, "col": 2 }, "items": [] },
+        { "championId": "jhin", "position": { "row": 3, "col": 5 }, "items": ["deathblade"] }
+      ],
+      "traits": [
+        { "traitId": "warden", "count": 4 },
+        { "traitId": "sniper", "count": 4 }
+      ],
+      "coreItems": ["guinsoos_rageblade", "giant_slayer", "sunfire_cape"],
+      "avgPlacement": 3.6,
+      "top4Rate": 62.1,
+      "winRate": 17.5,
+      "playstyle": "前排护卫抗伤，后排射手输出，优先给羊刀和巨人杀手"
+    },
+    {
+      "id": "team_4",
+      "name": "龙魂法师",
+      "tier": "A",
+      "champions": [
+        { "championId": "aurelion_sol", "position": { "row": 3, "col": 3 }, "items": ["blue_buff", "rabadons_deathcap"] },
+        { "championId": "shyvana", "position": { "row": 0, "col": 3 }, "items": ["warmogs_armor", "sunfire_cape"] },
+        { "championId": "brand", "position": { "row": 3, "col": 4 }, "items": ["morellonomicon"] },
+        { "championId": "morgana", "position": { "row": 2, "col": 2 }, "items": [] },
+        { "championId": "volibear", "position": { "row": 0, "col": 4 }, "items": [] },
+        { "championId": "lulu", "position": { "row": 3, "col": 2 }, "items": [] }
+      ],
+      "traits": [
+        { "traitId": "dragon", "count": 3 },
+        { "traitId": "arcane", "count": 3 }
+      ],
+      "coreItems": ["blue_buff", "rabadons_deathcap", "warmogs_armor"],
+      "avgPlacement": 3.8,
+      "top4Rate": 58.7,
+      "winRate": 15.2,
+      "playstyle": "围绕龙族羁绊构建，龙王为核心输出，前排龙女抗伤"
+    },
+    {
+      "id": "team_5",
+      "name": "圣光骑士",
+      "tier": "A",
+      "champions": [
+        { "championId": "kayle", "position": { "row": 3, "col": 3 }, "items": ["guinsoos_rageblade", "rapid_firecannon"] },
+        { "championId": "garen", "position": { "row": 0, "col": 3 }, "items": ["sunfire_cape"] },
+        { "championId": "darius", "position": { "row": 0, "col": 4 }, "items": [] },
+        { "championId": "jarvan", "position": { "row": 0, "col": 2 }, "items": [] },
+        { "championId": "lux", "position": { "row": 3, "col": 4 }, "items": ["ionic_spark"] },
+        { "championId": "kindred", "position": { "row": 2, "col": 3 }, "items": [] }
+      ],
+      "traits": [
+        { "traitId": "knight", "count": 4 },
+        { "traitId": "luminous", "count": 3 }
+      ],
+      "coreItems": ["guinsoos_rageblade", "rapid_firecannon", "sunfire_cape"],
+      "avgPlacement": 3.9,
+      "top4Rate": 56.3,
+      "winRate": 14.1,
+      "playstyle": "骑士前排抗伤，天使为核心输出，需要快速升8找天使"
+    },
+    {
+      "id": "team_6",
+      "name": "斗士猎人",
+      "tier": "B",
+      "champions": [
+        { "championId": "warwick", "position": { "row": 0, "col": 3 }, "items": ["bloodthirster", "titans_resolve"] },
+        { "championId": "vi", "position": { "row": 0, "col": 4 }, "items": [] },
+        { "championId": "rek_sai", "position": { "row": 0, "col": 2 }, "items": [] },
+        { "championId": "kindred", "position": { "row": 3, "col": 3 }, "items": ["guinsoos_rageblade"] },
+        { "championId": "ashe", "position": { "row": 3, "col": 4 }, "items": [] },
+        { "championId": "senna", "position": { "row": 3, "col": 2 }, "items": [] }
+      ],
+      "traits": [
+        { "traitId": "bruiser", "count": 4 },
+        { "traitId": "hunter", "count": 2 }
+      ],
+      "coreItems": ["bloodthirster", "titans_resolve", "guinsoos_rageblade"],
+      "avgPlacement": 4.2,
+      "top4Rate": 52.8,
+      "winRate": 11.6,
+      "playstyle": "斗士前排高血量，猎人后排输出，沃里克为核心"
+    },
+    {
+      "id": "team_7",
+      "name": "刺客暗影",
+      "tier": "B",
+      "champions": [
+        { "championId": "zed", "position": { "row": 3, "col": 3 }, "items": ["infinity_edge", "edge_of_night"] },
+        { "championId": "kayn", "position": { "row": 3, "col": 4 }, "items": ["bloodthirster"] },
+        { "championId": "kha_zix", "position": { "row": 3, "col": 2 }, "items": [] },
+        { "championId": "shaco", "position": { "row": 3, "col": 5 }, "items": [] },
+        { "championId": "pyke", "position": { "row": 2, "col": 3 }, "items": [] },
+        { "championId": "thresh", "position": { "row": 0, "col": 3 }, "items": ["sunfire_cape"] }
+      ],
+      "traits": [
+        { "traitId": "assassin", "count": 4 },
+        { "traitId": "ghostly", "count": 2 }
+      ],
+      "coreItems": ["infinity_edge", "edge_of_night", "bloodthirster"],
+      "avgPlacement": 4.3,
+      "top4Rate": 50.1,
+      "winRate": 10.8,
+      "playstyle": "刺客跳后排切输出，需要无尽和暗夜之刃，中期D牌追3星"
+    },
+    {
+      "id": "team_8",
+      "name": "永恒之森",
+      "tier": "B",
+      "champions": [
+        { "championId": "maokai", "position": { "row": 0, "col": 3 }, "items": ["warmogs_armor"] },
+        { "championId": "lillia", "position": { "row": 0, "col": 4 }, "items": [] },
+        { "championId": "neeko", "position": { "row": 2, "col": 3 }, "items": ["morellonomicon"] },
+        { "championId": "zyra", "position": { "row": 3, "col": 3 }, "items": ["rabadons_deathcap"] },
+        { "championId": "bard", "position": { "row": 3, "col": 4 }, "items": [] },
+        { "championId": "ornn", "position": { "row": 0, "col": 2 }, "items": [] }
+      ],
+      "traits": [
+        { "traitId": "woodland", "count": 4 },
+        { "traitId": "druid", "count": 2 }
+      ],
+      "coreItems": ["warmogs_armor", "morellonomicon", "rabadons_deathcap"],
+      "avgPlacement": 4.4,
+      "top4Rate": 48.5,
+      "winRate": 9.3,
+      "playstyle": "低费赌狗阵，追3星茂凯和妮蔻，中期成型后持续回血"
+    }
+  ]
+}

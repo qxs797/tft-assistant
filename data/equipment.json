@@ -1,0 +1,249 @@
+{
+  "baseItems": [
+    { "id": "bf_sword", "name": "暴风大剑", "icon": "bf_sword.png", "category": "attack" },
+    { "id": "recurve_bow", "name": "反曲之弓", "icon": "recurve_bow.png", "category": "attack" },
+    { "id": "needlessly_large_rod", "name": "无用大棒", "icon": "needlessly_large_rod.png", "category": "magic" },
+    { "id": "tear_of_the_goddess", "name": "女神之泪", "icon": "tear_of_the_goddess.png", "category": "magic" },
+    { "id": "chain_vest", "name": "锁子甲", "icon": "chain_vest.png", "category": "defense" },
+    { "id": "negatron_cloak", "name": "负极斗篷", "icon": "negatron_cloak.png", "category": "defense" },
+    { "id": "giants_belt", "name": "巨人腰带", "icon": "giants_belt.png", "category": "defense" },
+    { "id": "sparring_gloves", "name": "拳套", "icon": "sparring_gloves.png", "category": "utility" },
+    { "id": "spatula", "name": "金铲铲", "icon": "spatula.png", "category": "utility" }
+  ],
+  "completedItems": [
+    {
+      "id": "infinity_edge",
+      "name": "无尽之刃",
+      "icon": "infinity_edge.png",
+      "components": ["bf_sword", "sparring_gloves"],
+      "description": "+75%暴击伤害",
+      "stats": "+10攻击力, +20%暴击率",
+      "category": "attack"
+    },
+    {
+      "id": "guinsoos_rageblade",
+      "name": "鬼索的狂暴之刃",
+      "icon": "guinsoos_rageblade.png",
+      "components": ["recurve_bow", "needlessly_large_rod"],
+      "description": "每次攻击叠加攻速",
+      "stats": "+10%攻速, +10法术强度",
+      "category": "attack"
+    },
+    {
+      "id": "hextech_gunblade",
+      "name": "海克斯科技枪刃",
+      "icon": "hextech_gunblade.png",
+      "components": ["bf_sword", "needlessly_large_rod"],
+      "description": "伤害治疗自身",
+      "stats": "+10攻击力, +10法术强度",
+      "category": "attack"
+    },
+    {
+      "id": "spear_of_shojin",
+      "name": "朔极之矛",
+      "icon": "spear_of_shojin.png",
+      "components": ["bf_sword", "tear_of_the_goddess"],
+      "description": "攻击回蓝",
+      "stats": "+10攻击力, +15法力值",
+      "category": "magic"
+    },
+    {
+      "id": "giant_slayer",
+      "name": "巨人杀手",
+      "icon": "giant_slayer.png",
+      "components": ["bf_sword", "recurve_bow"],
+      "description": "对高血量目标额外伤害",
+      "stats": "+10攻击力, +10%攻速",
+      "category": "attack"
+    },
+    {
+      "id": "bloodthirster",
+      "name": "饮血剑",
+      "icon": "bloodthirster.png",
+      "components": ["bf_sword", "negatron_cloak"],
+      "description": "物理吸血",
+      "stats": "+10攻击力, +20魔抗",
+      "category": "attack"
+    },
+    {
+      "id": "deathblade",
+      "name": "死亡之刃",
+      "icon": "deathblade.png",
+      "components": ["bf_sword", "bf_sword"],
+      "description": "击杀叠加攻击力",
+      "stats": "+20攻击力",
+      "category": "attack"
+    },
+    {
+      "id": "rapid_firecannon",
+      "name": "疾射火炮",
+      "icon": "rapid_firecannon.png",
+      "components": ["recurve_bow", "recurve_bow"],
+      "description": "增加攻击距离",
+      "stats": "+20%攻速",
+      "category": "attack"
+    },
+    {
+      "id": "runaans_hurricane",
+      "name": "卢安娜的飓风",
+      "icon": "runaans_hurricane.png",
+      "components": ["recurve_bow", "negatron_cloak"],
+      "description": "攻击发射额外弹体",
+      "stats": "+10%攻速, +20魔抗",
+      "category": "attack"
+    },
+    {
+      "id": "statikk_shiv",
+      "name": "斯塔缇克电刃",
+      "icon": "statikk_shiv.png",
+      "components": ["recurve_bow", "tear_of_the_goddess"],
+      "description": "每3次攻击释放连锁闪电",
+      "stats": "+10%攻速, +15法力值",
+      "category": "magic"
+    },
+    {
+      "id": "titans_resolve",
+      "name": "泰坦的坚决",
+      "icon": "titans_resolve.png",
+      "components": ["recurve_bow", "chain_vest"],
+      "description": "叠层获得攻击力和法强",
+      "stats": "+10%攻速, +20护甲",
+      "category": "attack"
+    },
+    {
+      "id": "rabadons_deathcap",
+      "name": "灭世者的死亡之帽",
+      "icon": "rabadons_deathcap.png",
+      "components": ["needlessly_large_rod", "needlessly_large_rod"],
+      "description": "大幅提升法术强度",
+      "stats": "+20法术强度",
+      "category": "magic"
+    },
+    {
+      "id": "archangels_staff",
+      "name": "大天使之杖",
+      "icon": "archangels_staff.png",
+      "components": ["needlessly_large_rod", "tear_of_the_goddess"],
+      "description": "战斗中持续获得法强",
+      "stats": "+10法术强度, +15法力值",
+      "category": "magic"
+    },
+    {
+      "id": "ionic_spark",
+      "name": "离子火花",
+      "icon": "ionic_spark.png",
+      "components": ["needlessly_large_rod", "negatron_cloak"],
+      "description": "削减附近敌人魔抗",
+      "stats": "+10法术强度, +20魔抗",
+      "category": "magic"
+    },
+    {
+      "id": "morellonomicon",
+      "name": "莫雷洛秘典",
+      "icon": "morellonomicon.png",
+      "components": ["needlessly_large_rod", "giants_belt"],
+      "description": "技能造成灼烧效果",
+      "stats": "+10法术强度, +150生命值",
+      "category": "magic"
+    },
+    {
+      "id": "blue_buff",
+      "name": "蓝霸符",
+      "icon": "blue_buff.png",
+      "components": ["tear_of_the_goddess", "tear_of_the_goddess"],
+      "description": "释放技能后回蓝",
+      "stats": "+30法力值",
+      "category": "magic"
+    },
+    {
+      "id": "frozen_heart",
+      "name": "冰霜之心",
+      "icon": "frozen_heart.png",
+      "components": ["tear_of_the_goddess", "chain_vest"],
+      "description": "降低附近敌人攻速",
+      "stats": "+15法力值, +20护甲",
+      "category": "defense"
+    },
+    {
+      "id": "redemption",
+      "name": "救赎",
+      "icon": "redemption.png",
+      "components": ["tear_of_the_goddess", "giants_belt"],
+      "description": "定期治疗友军",
+      "stats": "+15法力值, +150生命值",
+      "category": "defense"
+    },
+    {
+      "id": "sunfire_cape",
+      "name": "日炎斗篷",
+      "icon": "sunfire_cape.png",
+      "components": ["chain_vest", "giants_belt"],
+      "description": "灼烧附近敌人",
+      "stats": "+20护甲, +150生命值",
+      "category": "defense"
+    },
+    {
+      "id": "thornmail",
+      "name": "荆棘之甲",
+      "icon": "thornmail.png",
+      "components": ["chain_vest", "chain_vest"],
+      "description": "反弹物理伤害",
+      "stats": "+40护甲",
+      "category": "defense"
+    },
+    {
+      "id": "dragons_claw",
+      "name": "巨龙之爪",
+      "icon": "dragons_claw.png",
+      "components": ["negatron_cloak", "negatron_cloak"],
+      "description": "大幅提升魔抗",
+      "stats": "+40魔抗",
+      "category": "defense"
+    },
+    {
+      "id": "warmogs_armor",
+      "name": "狂徒铠甲",
+      "icon": "warmogs_armor.png",
+      "components": ["giants_belt", "giants_belt"],
+      "description": "持续回复生命值",
+      "stats": "+300生命值",
+      "category": "defense"
+    },
+    {
+      "id": "thieves_gloves",
+      "name": "窃贼手套",
+      "icon": "thieves_gloves.png",
+      "components": ["sparring_gloves", "sparring_gloves"],
+      "description": "随机获得装备效果",
+      "stats": "+20%暴击率, +20%闪避率",
+      "category": "utility"
+    },
+    {
+      "id": "quicksilver",
+      "name": "水银",
+      "icon": "quicksilver.png",
+      "components": ["sparring_gloves", "negatron_cloak"],
+      "description": "战斗开始时免疫控制",
+      "stats": "+20%暴击率, +20魔抗",
+      "category": "utility"
+    },
+    {
+      "id": "edge_of_night",
+      "name": "暗夜之刃",
+      "icon": "edge_of_night.png",
+      "components": ["sparring_gloves", "chain_vest"],
+      "description": "低血量时获得护盾",
+      "stats": "+20%暴击率, +20护甲",
+      "category": "defense"
+    },
+    {
+      "id": "hand_of_justice",
+      "name": "正义之手",
+      "icon": "hand_of_justice.png",
+      "components": ["sparring_gloves", "tear_of_the_goddess"],
+      "description": "随机获得伤害或治疗加成",
+      "stats": "+20%暴击率, +15法力值",
+      "category": "utility"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "version": "14.1",
+  "runes": [
+    {
+      "id": "rune_1",
+      "name": "羽量级选手",
+      "description": "1阶和2阶英雄获得30%攻速和30法术强度",
+      "tier": 1,
+      "icon": "rune_lightweight.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_2",
+      "name": "战斗法师",
+      "description": "你的英雄在战斗开始时获得法术强度，每过5秒增加",
+      "tier": 1,
+      "icon": "rune_battle_mage.png",
+      "relatedTraits": ["arcane"]
+    },
+    {
+      "id": "rune_3",
+      "name": "护卫之徽",
+      "description": "获得一个护卫转职道具",
+      "tier": 2,
+      "icon": "rune_warden_emblem.png",
+      "relatedTraits": ["warden"]
+    },
+    {
+      "id": "rune_4",
+      "name": "法师之徽",
+      "description": "获得一个法师转职道具",
+      "tier": 2,
+      "icon": "rune_mage_emblem.png",
+      "relatedTraits": ["arcane"]
+    },
+    {
+      "id": "rune_5",
+      "name": "源计划植入",
+      "description": "你的英雄每拥有1件装备获得100生命值和10%攻击力",
+      "tier": 1,
+      "icon": "rune_augment_a.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_6",
+      "name": "便携锻炉",
+      "description": "获得一个神器锻造器，可以打造特殊装备",
+      "tier": 2,
+      "icon": "rune_forge.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_7",
+      "name": "决斗大师之魂",
+      "description": "你的决斗大师英雄额外获得15%攻速",
+      "tier": 2,
+      "icon": "rune_duelist_soul.png",
+      "relatedTraits": ["duelist"]
+    },
+    {
+      "id": "rune_8",
+      "name": "利滚利",
+      "description": "立即获得10金币，利息上限提升到7",
+      "tier": 1,
+      "icon": "rune_interest.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_9",
+      "name": "组件百宝袋",
+      "description": "获得3个随机基础装备",
+      "tier": 1,
+      "icon": "rune_component_bag.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_10",
+      "name": "窃贼帮派",
+      "description": "战斗开始时，你的英雄从最近的敌人身上偷取一件基础装备",
+      "tier": 2,
+      "icon": "rune_thief_gang.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_11",
+      "name": "复苏之风",
+      "description": "你的英雄在战斗中每秒回复2%最大生命值",
+      "tier": 2,
+      "icon": "rune_revive_wind.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_12",
+      "name": "潘多拉的装备",
+      "description": "备战席上的装备每回合随机变化",
+      "tier": 1,
+      "icon": "rune_pandora.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_13",
+      "name": "暗影之刃",
+      "description": "你的刺客英雄暴击率+25%",
+      "tier": 2,
+      "icon": "rune_shadow_blade.png",
+      "relatedTraits": ["assassin"]
+    },
+    {
+      "id": "rune_14",
+      "name": "星界赐福",
+      "description": "你的英雄在击杀敌人后回复15%最大生命值",
+      "tier": 2,
+      "icon": "rune_star_blessing.png",
+      "relatedTraits": []
+    },
+    {
+      "id": "rune_15",
+      "name": "二进制空投",
+      "description": "你的英雄在升到2星时获得一件随机成装",
+      "tier": 3,
+      "icon": "rune_binary.png",
+      "relatedTraits": []
+    }
+  ]
+}
